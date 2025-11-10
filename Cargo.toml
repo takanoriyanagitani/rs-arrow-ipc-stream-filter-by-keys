@@ -3,6 +3,18 @@ name = "rs-arrow-ipc-stream-filter-by-keys"
 version = "0.1.0"
 edition = "2024"
 
+description = "Filter for Arrow IPC stream using keys"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-arrow-ipc-stream-filter-by-keys"
+homepage = "https://github.com/takanoriyanagitani/rs-arrow-ipc-stream-filter-by-keys"
+documentation = "https://docs.rs/rs-arrow-ipc-stream-filter-by-keys/latest"
+keywords = ["arrow", "ipc", "stream", "filter", "keys"]
+categories = ["command-line-utilities"]
+
+exclude = [
+	"arrow-ipc-stream-filter-by-keys",
+]
+
 [lints.rust]
 unsafe_code = "forbid"
 
